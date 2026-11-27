@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO -->
+  <title>Бизнесіңізге заманауи сайт — Web Studio | Қазақстан</title>
+  <meta name="description" content="Қазақстандағы шағын және орта бизнеске арналған кәсіби сайттар: лендинг, корпоративтік сайт, интернет-дүкен. Телефонға бейімделген, жылдам, SEO-ға дайын. 14 күнде іске қосамыз.">
+  <meta name="keywords" content="сайт жасау, сайт жасату Алматы, сайт жасату Астана, лендинг, интернет-дүкен, веб-студия Қазақстан">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="canonical" href="https://example.kz/">
+
+  <!-- Open Graph (WhatsApp, Telegram, Facebook алдын ала көрінісі) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="kk_KZ">
+  <meta property="og:site_name" content="Web Studio">
+  <meta property="og:title" content="Бизнесіңізге заманауи сайт — Web Studio">
+  <meta property="og:description" content="Шағын және орта бизнеске арналған кәсіби сайттар. 14 күнде іске қосамыз.">
+  <meta property="og:url" content="https://example.kz/">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Қаріп: Inter қазақ әріптерін толық қолдайды -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <!-- JS қосулы болса ғана анимацияны іске қосамыз (JS-сіз мазмұн бәрібір көрінеді) -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- Құрылымдық деректер (Google үшін) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Web Studio",
+    "description": "Қазақстандағы шағын және орта бизнеске арналған сайттар жасау.",
+    "url": "https://example.kz/",
+    "telephone": "+7 700 123 45 67",
+    "areaServed": "KZ",
+    "address": { "@type": "PostalAddress", "addressCountry": "KZ", "addressLocality": "Алматы" },
+    "priceRange": "150 000 ₸ – 600 000 ₸"
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Негізгі мазмұнға өту</a>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Web Studio — басты бет">Web<span>Studio</span></a>
+
+      <nav class="nav" id="nav" aria-label="Негізгі мәзір">
+        <a href="#services" class="nav__link">Қызметтер</a>
+        <a href="#works" class="nav__link">Жұмыстар</a>
+        <a href="#pricing" class="nav__link">Бағалар</a>
+        <a href="#about" class="nav__link">Біз туралы</a>
+        <a href="#contact" class="nav__link">Байланыс</a>
+      </nav>
+
+      <a href="https://wa.me/77001234567?text=Сәлеметсіз%20бе!%20Сайт%20жасату%20бойынша%20кеңес%20алғым%20келеді."
+         class="btn btn--dark btn--sm header__cta" target="_blank" rel="noopener">Кеңес алу</a>
+
+      <button class="burger" id="burger" type="button" aria-label="Мәзірді ашу" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="eyebrow reveal">Қазақстандағы шағын және орта бизнеске арналған веб-студия</p>
+        <h1 class="hero__title reveal">Бизнесіңізге<br>заманауи сайт</h1>
+        <p class="hero__text reveal">
+          Клиент тартатын, телефонда жылдам ашылатын және Google-да табылатын сайттарды
+          14 күнде жасап, іске қосамыз.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="https://wa.me/77001234567?text=Сәлеметсіз%20бе!%20Сайт%20жасатқым%20келеді."
+             class="btn btn--dark" target="_blank" rel="noopener">WhatsApp-қа жазу</a>
+          <a href="#works" class="btn btn--light">Жұмыстарды көру</a>
+        </div>
+
+        <ul class="stats reveal">
+          <li><strong>50+</strong><span>аяқталған жоба</span></li>
+          <li><strong>14 күн</strong><span>орташа мерзім</span></li>
+          <li><strong>100%</strong><span>телефонға бейімделген</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Қызметтер ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Қызметтер</p>
+          <h2 class="section__title">Не істейміз</h2>
+          <p class="section__text">Сайттың идеясынан бастап іске қосылуына дейінгі барлық жұмысты өзімізге аламыз.</p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <span class="card__num">01</span>
+            <h3 class="card__title">Лендинг</h3>
+            <p class="card__text">Бір өнімге немесе қызметке арналған, өтінім жинайтын бір беттік сайт.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__num">02</span>
+            <h3 class="card__title">Корпоративтік сайт</h3>
+            <p class="card__text">Компания, қызметтер, команда және байланыс беттері бар толық сайт.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__num">03</span>
+            <h3 class="card__title">Интернет-дүкен</h3>
+            <p class="card__text">Тауар каталогы, себет және Kaspi, карта арқылы төлем қабылдау.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__num">04</span>
+            <h3 class="card__title">Редизайн</h3>
+            <p class="card__text">Ескірген сайтты заманауи, жылдам және ыңғайлы етіп жаңартамыз.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__num">05</span>
+            <h3 class="card__title">SEO баптау</h3>
+            <p class="card__text">Сайтыңызды Google мен Яндекс іздеуінде жоғары көрсетуге дайындаймыз.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__num">06</span>
+            <h3 class="card__title">Қолдау көрсету</h3>
+            <p class="card__text">Іске қосқаннан кейін мәтін, сурет, баға өзгерістерін жылдам енгіземіз.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Жұмыс үлгілері ===== -->
+    <section class="section section--gray" id="works">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Портфолио</p>
+          <h2 class="section__title">Жұмыс үлгілері</h2>
+          <p class="section__text">Әр түрлі салаларға арналған сайт үлгілері.</p>
+        </header>
+
+        <div class="grid grid--2">
+          <article class="work reveal">
+            <div class="work__preview work__preview--1" aria-hidden="true">
+              <div class="mock"><i></i><i></i><i></i><b></b><b></b><b class="short"></b></div>
+            </div>
+            <div class="work__body">
+              <span class="work__tag">Лендинг · Кофехана</span>
+              <h3 class="work__title">Dala Coffee</h3>
+              <p class="work__text">Мәзір, мекенжай және онлайн тапсырыс. Өтінімдер 2 есе өсті.</p>
+            </div>
+          </article>
+
+          <article class="work reveal">
+            <div class="work__preview work__preview--2" aria-hidden="true">
+              <div class="mock"><i></i><i></i><i></i><b></b><b class="short"></b><b></b></div>
+            </div>
+            <div class="work__body">
+              <span class="work__tag">Корпоративтік сайт · Медицина</span>
+              <h3 class="work__title">Arman Dental</h3>
+              <p class="work__text">Дәрігерлер, қызметтер бағасы және қабылдауға онлайн жазылу.</p>
+            </div>
+          </article>
+
+          <article class="work reveal">
+            <div class="work__preview work__preview--3" aria-hidden="true">
+              <div class="mock"><i></i><i></i><i></i><b class="short"></b><b></b><b></b></div>
+            </div>
+            <div class="work__body">
+              <span class="work__tag">Корпоративтік сайт · Құрылыс</span>
+              <h3 class="work__title">Steppe Build</h3>
+              <p class="work__text">Орындалған нысандар портфолиосы және смета есептеуге өтінім.</p>
+            </div>
+          </article>
+
+          <article class="work reveal">
+            <div class="work__preview work__preview--4" aria-hidden="true">
+              <div class="mock"><i></i><i></i><i></i><b></b><b></b><b class="short"></b></div>
+            </div>
+            <div class="work__body">
+              <span class="work__tag">Интернет-дүкен · Сұлулық</span>
+              <h3 class="work__title">Ainur Beauty</h3>
+              <p class="work__text">Косметика каталогы, себет және Kaspi арқылы төлем.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Бағалар ===== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Бағалар</p>
+          <h2 class="section__title">Ашық және түсінікті баға</h2>
+          <p class="section__text">Жасырын төлемдер жоқ. Домен мен хостингті баптау бағаға кіреді.</p>
+        </header>
+
+        <div class="grid grid--3 pricing">
+          <article class="price reveal">
+            <h3 class="price__name">Старт</h3>
+            <p class="price__desc">Жаңа бастаған бизнеске</p>
+            <p class="price__value">150 000 ₸</p>
+            <ul class="price__list">
+              <li>Бір беттік лендинг</li>
+              <li>Телефонға бейімделген дизайн</li>
+              <li>WhatsApp батырмасы</li>
+              <li>Негізгі SEO баптау</li>
+              <li>Мерзімі: 7 күн</li>
+            </ul>
+            <a href="https://wa.me/77001234567?text=Сәлеметсіз%20бе!%20«Старт»%20тарифі%20қызықтырады."
+               class="btn btn--light btn--block" target="_blank" rel="noopener">Тапсырыс беру</a>
+          </article>
+
+          <article class="price price--featured reveal">
+            <span class="price__badge">Танымал</span>
+            <h3 class="price__name">Бизнес</h3>
+            <p class="price__desc">Өсіп келе жатқан компанияға</p>
+            <p class="price__value">300 000 ₸</p>
+            <ul class="price__list">
+              <li>5 бетке дейін</li>
+              <li>Жеке дизайн</li>
+              <li>Өтінім формасы мен карта</li>
+              <li>Толық SEO баптау</li>
+              <li>1 ай тегін қолдау</li>
+              <li>Мерзімі: 14 күн</li>
+            </ul>
+            <a href="https://wa.me/77001234567?text=Сәлеметсіз%20бе!%20«Бизнес»%20тарифі%20қызықтырады."
+               class="btn btn--white btn--block" target="_blank" rel="noopener">Тапсырыс беру</a>
+          </article>
+
+          <article class="price reveal">
+            <h3 class="price__name">Дүкен</h3>
+            <p class="price__desc">Онлайн сауда үшін</p>
+            <p class="price__value">600 000 ₸</p>
+            <ul class="price__list">
+              <li>Тауар каталогы мен себет</li>
+              <li>Kaspi және картамен төлем</li>
+              <li>Басқару панелі</li>
+              <li>Толық SEO баптау</li>
+              <li>3 ай тегін қолдау</li>
+              <li>Мерзімі: 30 күн</li>
+            </ul>
+            <a href="https://wa.me/77001234567?text=Сәлеметсіз%20бе!%20«Дүкен»%20тарифі%20қызықтырады."
+               class="btn btn--light btn--block" target="_blank" rel="noopener">Тапсырыс беру</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Біз туралы ===== -->
+    <section class="section section--gray" id="about">
+      <div class="container about">
+        <div class="about__text reveal">
+          <p class="eyebrow">Біз туралы</p>
+          <h2 class="section__title">Шағын команда — үлкен жауапкершілік</h2>
+          <p>
+            Біз — Қазақстандағы кәсіпкерлерге арналған шағын веб-студиямыз. Әр жобаны
+            өз бизнесіміздей көреміз: артық сөзсіз, нақты нәтижеге жұмыс істейміз.
+          </p>
+          <p>
+            Сіз бізбен тікелей сөйлесесіз — менеджерлер мен делдалдарсыз. Сондықтан
+            жұмыс жылдам, ал баға әділ.
+          </p>
+        </div>
+
+        <ol class="steps reveal">
+          <li><strong>Танысу</strong><span>Бизнесіңіз бен мақсатыңызды тыңдаймыз.</span></li>
+          <li><strong>Дизайн</strong><span>Сайттың көрінісін бірге бекітеміз.</span></li>
+          <li><strong>Әзірлеу</strong><span>Сайтты жасап, барлық құрылғыда тексереміз.</span></li>
+          <li><strong>Іске қосу</strong><span>Доменге шығарып, қолдау көрсетеміз.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Байланыс ===== -->
+    <section class="section cta" id="contact">
+      <div class="container cta__inner reveal">
+        <h2 class="cta__title">Сайтыңызды бүгін бастайық</h2>
+        <p class="cta__text">WhatsApp-қа жазыңыз — 15 минут ішінде жауап береміз. Кеңес тегін.</p>
+        <div class="cta__actions">
+          <a href="https://wa.me/77001234567?text=Сәлеметсіз%20бе!%20Сайт%20жасатқым%20келеді."
+             class="btn btn--white" target="_blank" rel="noopener">WhatsApp-қа жазу</a>
+          <a href="tel:+77001234567" class="btn btn--outline">+7 700 123 45 67</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo">Web<span>Studio</span></a>
+      <p>© <span id="year">2026</span> Web Studio. Барлық құқықтар қорғалған.</p>
+      <a href="mailto:hello@example.kz" class="footer__link">hello@example.kz</a>
+    </div>
+  </footer>
+
+  <!-- Тұрақты WhatsApp батырмасы -->
+  <a href="https://wa.me/77001234567?text=Сәлеметсіз%20бе!%20Сайт%20жасату%20бойынша%20сұрағым%20бар."
+     class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp арқылы жазу">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+      <path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02C2.62 6.86 6.84 2.64 12.06 2.64c2.52 0 4.9.99 6.68 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.23 9.41-9.45 9.41m8.04-17.45A11.3 11.3 0 0 0 12.05.72C5.78.72.68 5.82.68 12.08c0 2 .52 3.96 1.52 5.68L.58 23.5l5.88-1.54a11.3 11.3 0 0 0 5.58 1.42h.01c6.26 0 11.36-5.1 11.37-11.36 0-3.04-1.18-5.89-3.33-8.04"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
