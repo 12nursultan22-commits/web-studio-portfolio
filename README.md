@@ -11,6 +11,8 @@
 ├── css/style.css       # Барлық стильдер
 ├── js/main.js          # Мобильді мәзір, анимациялар, жыл
 ├── assets/favicon.svg  # Сайт иконкасы
+├── assets/photo.jpg    # Hero-дағы фото (540×720, 3:4)
+├── assets/photo-sm.jpg # Телефонға арналған кішірек нұсқасы
 ├── robots.txt          # Іздеу роботтарына нұсқау
 └── sitemap.xml         # Сайт картасы
 ```
@@ -43,6 +45,7 @@ npx serve .
 | Email | `index.html` (footer) | `hello@example.kz` |
 | Домен | `index.html` (canonical, og:url, JSON-LD), `robots.txt`, `sitemap.xml` | `https://example.kz/` |
 | Студия атауы | `index.html`, `404.html` | `Web Studio` |
+| Hero фотосы | `assets/photo.jpg`, `assets/photo-sm.jpg` (3:4 пропорция, сол атаумен ауыстырыңыз) | қазіргі фото |
 | Жұмыс үлгілері мен бағалар | `index.html` | үлгі мәтіндер |
 | **Клиент пікірлері** | `index.html` (`#reviews` бөлімі) | ойдан жазылған үлгілер — міндетті түрде нақты пікірлерге ауыстырыңыз немесе бөлімді алып тастаңыз |
 

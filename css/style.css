@@ -316,51 +316,24 @@ svg { display: block; }
   animation: pop 1.2s .2s var(--ease) both;
 }
 
-.device {
+/* Фото: арка пішінді рамка, шеңбердің алдында тұрады */
+.hero__photo {
   position: absolute;
-  background: var(--ink);
-  box-shadow: 0 30px 60px -20px rgba(21, 20, 19, .45);
-}
-.device--browser {
-  left: 12%;
-  bottom: 14%;
-  width: 70%;
-  aspect-ratio: 16 / 10.5;
-  border-radius: 8px;
+  left: 16%;
+  bottom: 0;
+  width: 68%;
+  aspect-ratio: 3 / 4;
   overflow: hidden;
-  animation: float 6s ease-in-out infinite;
+  border-radius: 999px 999px 0 0;
+  box-shadow: 0 30px 60px -24px rgba(21, 20, 19, .45);
+  animation: pop 1.2s .35s var(--ease) both;
 }
-.device__bar { display: flex; gap: 5px; padding: 10px 12px; background: #262421; }
-.device__bar i { width: 7px; height: 7px; border-radius: 50%; background: #4a4641; }
-.device__screen { display: flex; flex-direction: column; gap: 10px; padding: 9% 9%; }
-
-.device__title {
-  font-family: var(--font-serif);
-  font-size: clamp(22px, 3vw, 40px);
-  line-height: .95;
-  text-transform: uppercase;
-  color: var(--bg);
+.hero__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
 }
-.device__line { width: 70%; height: 6px; background: #3a3733; border-radius: 3px; }
-.device__line--short { width: 45%; }
-.device__btn { width: 30%; height: 18px; margin-top: 6px; background: var(--accent); }
-
-.device--phone {
-  right: 6%;
-  bottom: 6%;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  width: 24%;
-  aspect-ratio: 9 / 18;
-  padding: 40px 12px 0;
-  border: 5px solid #262421;
-  border-radius: 20px;
-  animation: float 6s 1.5s ease-in-out infinite;
-}
-.device--phone .device__title { font-size: clamp(14px, 1.6vw, 20px); }
-.device--phone .device__line { width: 90%; }
-.device--phone .device__btn { width: 70%; }
 
 /* Айналатын дөңгелек белгі */
 .badge {
@@ -576,13 +549,13 @@ svg { display: block; }
 }
 
 /* ---------- Бағалар ---------- */
-.pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.pricing { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 
 .price {
   position: relative;
   display: flex;
   flex-direction: column;
-  padding: 32px;
+  padding: 28px 24px;
   border: 1px solid var(--line);
   background: var(--white);
   transition: transform .35s var(--ease);
@@ -618,9 +591,15 @@ svg { display: block; }
 .price__value {
   margin: 24px 0;
   font-family: var(--font-serif);
-  font-size: 46px;
+  font-size: 42px;
   font-weight: 500;
   line-height: 1;
+  white-space: nowrap;
+}
+.price__value small {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--muted);
 }
 
 .price__list { flex: 1; margin-bottom: 28px; }
@@ -762,7 +741,6 @@ svg { display: block; }
 /* ---------- Анимациялар ---------- */
 @keyframes rise { from { opacity: 0; transform: scaleY(1.18) translateY(30px); } }
 @keyframes pop { from { opacity: 0; transform: scale(.85); } }
-@keyframes float { 50% { transform: translateY(-10px); } }
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .js .reveal {
@@ -787,6 +765,7 @@ svg { display: block; }
   .section--line::before { max-width: calc(100% - 64px); }
 
   .projects { grid-template-columns: repeat(2, 1fr); }
+  .pricing { grid-template-columns: repeat(2, 1fr); }
   .services { grid-template-columns: 1fr 1fr; }
   .features { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; padding: 32px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .contact__inner { grid-template-columns: 1fr 1fr; }
@@ -828,7 +807,6 @@ svg { display: block; }
   .badge { right: 0; top: 4%; }
 
   .section__head { grid-template-columns: 1fr; gap: 16px; }
-  .pricing { grid-template-columns: 1fr; max-width: 480px; }
   .about { grid-template-columns: 1fr; gap: 48px; }
   .reviews { grid-template-columns: 1fr; max-width: 560px; }
 }
@@ -841,7 +819,6 @@ svg { display: block; }
   .hero__actions .btn { flex: 1 1 100%; }
   .badge { width: 100px; height: 100px; }
   .badge__text { font-size: 8px; }
-  .device--phone { border-width: 4px; border-radius: 14px; padding: 24px 8px 0; }
 
   .projects { gap: 28px 14px; }
   .project__info { flex-direction: column; gap: 6px; }
@@ -851,6 +828,7 @@ svg { display: block; }
   .features { grid-template-columns: 1fr; }
   .stats { gap: 24px; }
   .stats strong { font-size: 38px; }
+  .pricing { grid-template-columns: 1fr; }
   .price { padding: 28px 22px; }
   .review { padding: 24px 20px 20px 48px; }
   .review::before { left: 16px; }
