@@ -42,8 +42,7 @@ npx serve .
 |----|-------|-------------|
 | WhatsApp нөмірі | `index.html` (барлық `wa.me/...` сілтемелері) | `77473614783` |
 | Телефон нөмірі | `index.html` (`tel:` сілтемесі және JSON-LD) | `+7 747 361 47 83` |
-| Email | `index.html` (footer) | `hello@example.kz` |
-| Домен | `index.html` (canonical, og:url, JSON-LD), `robots.txt`, `sitemap.xml` | `https://example.kz/` |
+| Домен | `index.html` (canonical, og:url, JSON-LD), `robots.txt`, `sitemap.xml` | `https://web-studio-portfolio.pages.dev/` |
 | Студия атауы | `index.html`, `404.html` | `Web Studio` |
 | Hero фотосы | `assets/photo.webp`, `photo-sm.webp`, `photo.png` — фоны мөлдір, 2:3 пропорция | қазіргі фото |
 | Жұмыс үлгілері | `index.html` (`#works`) | Royal Select, Abir Perfumes |
@@ -51,13 +50,23 @@ npx serve .
 Нөмірді бірден ауыстыру үшін редактордағы «Find & Replace» (Ctrl+Shift+H) арқылы
 `77473614783` мәнін жаңа нөмірге (тек сандар, `+` белгісінсіз) ауыстырыңыз.
 
-## Интернетке шығару (тегін)
+## Интернетке шығару (Cloudflare Pages, тегін)
 
-Сайт статикалық, сондықтан кез келген хостингке файлдарды жай көшіру жеткілікті:
+1. <https://dash.cloudflare.com> → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
+2. GitHub-ты қосып, `web-studio-portfolio` репозиторийін таңдаңыз
+   (тізімде болмаса: **Configure GitHub App** → репозиторийге рұқсат беріңіз).
+3. Баптаулар:
+   - **Project name:** `web-studio-portfolio`
+   - **Production branch:** `claude/lucid-curie-ol5dfn` (немесе кейін `main`-ге біріктірсеңіз — `main`)
+   - **Framework preset:** `None`
+   - **Build command:** бос қалдырыңыз
+   - **Build output directory:** `/`
+4. **Save and Deploy** — 1 минуттан кейін сайт `https://web-studio-portfolio.pages.dev` мекенжайында ашылады.
 
-- **Netlify** — <https://app.netlify.com/drop> бетіне жоба папкасын сүйреп апарыңыз.
-- **GitHub Pages** — репозиторий → Settings → Pages → Branch: `main`, папка: `/ (root)`.
-- **Vercel** — репозиторийді импорттаңыз, баптаусыз жұмыс істейді.
+Әр push-тан кейін сайт өздігінен жаңарады. Cloudflare басқа мекенжай берсе (атау бос болмаса),
+`index.html` (canonical, og:url, JSON-LD), `robots.txt` және `sitemap.xml` ішіндегі мекенжайды ауыстырыңыз.
+
+Өз доменіңізді қосу: жоба → **Custom domains** → **Set up a custom domain**.
 
 Жариялағаннан кейін сайтты [Google Search Console](https://search.google.com/search-console)
 жүйесіне қосып, `sitemap.xml` файлын жіберіңіз.
