@@ -42,7 +42,7 @@ npx serve .
 |----|-------|-------------|
 | WhatsApp нөмірі | `index.html` (барлық `wa.me/...` сілтемелері) | `77473614783` |
 | Телефон нөмірі | `index.html` (`tel:` сілтемесі және JSON-LD) | `+7 747 361 47 83` |
-| Домен | `index.html` (canonical, og:url, JSON-LD), `robots.txt`, `sitemap.xml` | `https://web-studio-portfolio.pages.dev/` |
+| Домен | `index.html` (canonical, og:url, JSON-LD), `robots.txt`, `sitemap.xml` | `https://12nursultan22-commits.github.io/web-studio-portfolio/` |
 | Студия атауы | `index.html`, `404.html` | `Web Studio` |
 | Hero фотосы | `assets/photo.webp`, `photo-sm.webp`, `photo.png` — фоны мөлдір, 2:3 пропорция | қазіргі фото |
 | Жұмыс үлгілері | `index.html` (`#works`) | Royal Select, Abir Perfumes |
@@ -50,7 +50,20 @@ npx serve .
 Нөмірді бірден ауыстыру үшін редактордағы «Find & Replace» (Ctrl+Shift+H) арқылы
 `77473614783` мәнін жаңа нөмірге (тек сандар, `+` белгісінсіз) ауыстырыңыз.
 
-## Интернетке шығару (Cloudflare Pages, тегін)
+## Сайттың мекенжайы
+
+Сайт GitHub Pages арқылы `gh-pages` бұтағынан жарияланады:
+<https://12nursultan22-commits.github.io/web-studio-portfolio/>
+
+Жаңарту үшін өзгерістерді `gh-pages` бұтағына push етіңіз:
+
+```bash
+git push origin HEAD:gh-pages
+```
+
+GitHub-та: репозиторий → **Settings** → **Pages** → Source: **Deploy from a branch**, Branch: `gh-pages`, папка `/ (root)`.
+
+## Балама: Cloudflare Pages (тегін)
 
 1. <https://dash.cloudflare.com> → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
 2. GitHub-ты қосып, `web-studio-portfolio` репозиторийін таңдаңыз

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://web-studio-portfolio.pages.dev/sitemap.xml
+Sitemap: https://12nursultan22-commits.github.io/web-studio-portfolio/sitemap.xml
