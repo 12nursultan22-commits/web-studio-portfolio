@@ -106,8 +106,9 @@
             <div class="hero__circle" aria-hidden="true"></div>
 
             <picture class="hero__photo">
-              <source media="(max-width: 640px)" srcset="assets/photo-sm.jpg">
-              <img src="assets/photo.jpg" width="540" height="720"
+              <source type="image/webp" media="(max-width: 640px)" srcset="assets/photo-sm.webp">
+              <source type="image/webp" srcset="assets/photo.webp">
+              <img src="assets/photo.png" width="460" height="690"
                    alt="Web Studio негізін қалаушы" fetchpriority="high">
             </picture>
 
@@ -137,9 +138,13 @@
         <div class="projects">
           <a class="project project--link reveal" href="https://royal-select.pages.dev/" target="_blank" rel="noopener">
             <div class="cover cover--dark" aria-hidden="true">
-              <span class="cover__nav"></span>
               <span class="cover__title cover__title--serif">Royal<br>Select</span>
-              <span class="cover__shape cover__shape--arch cover__shape--accent"></span>
+              <div class="cover__phone">
+                <picture>
+                  <source type="image/webp" srcset="assets/work-royal-select.webp">
+                  <img src="assets/work-royal-select.jpg" width="460" height="814" alt="" loading="lazy">
+                </picture>
+              </div>
             </div>
             <div class="project__info">
               <span class="project__num">01</span>
@@ -153,9 +158,13 @@
 
           <a class="project project--link reveal" href="https://abirperfumes.pages.dev/" target="_blank" rel="noopener">
             <div class="cover cover--taupe" aria-hidden="true">
-              <span class="cover__nav"></span>
               <span class="cover__title cover__title--serif">Abir<br>Perfumes</span>
-              <span class="cover__shape cover__shape--bottle cover__shape--light"></span>
+              <div class="cover__phone">
+                <picture>
+                  <source type="image/webp" srcset="assets/work-abir-perfumes.webp">
+                  <img src="assets/work-abir-perfumes.jpg" width="460" height="814" alt="" loading="lazy">
+                </picture>
+              </div>
             </div>
             <div class="project__info">
               <span class="project__num">02</span>
