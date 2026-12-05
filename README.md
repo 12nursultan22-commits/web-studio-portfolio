@@ -46,7 +46,7 @@ npx serve .
 | Домен | `index.html` (canonical, og:url, JSON-LD), `robots.txt`, `sitemap.xml` | `https://example.kz/` |
 | Студия атауы | `index.html`, `404.html` | `Web Studio` |
 | Hero фотосы | `assets/photo.jpg`, `assets/photo-sm.jpg` (3:4 пропорция, сол атаумен ауыстырыңыз) | қазіргі фото |
-| Жұмыс үлгілері | `index.html` (`#works`) | 01–02 нақты жобалар, 03–06 ойдан алынған үлгілер |
+| Жұмыс үлгілері | `index.html` (`#works`) | Royal Select, Abir Perfumes |
 
 Нөмірді бірден ауыстыру үшін редактордағы «Find & Replace» (Ctrl+Shift+H) арқылы
 `77473614783` мәнін жаңа нөмірге (тек сандар, `+` белгісінсіз) ауыстырыңыз.
