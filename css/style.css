@@ -393,7 +393,21 @@ svg { display: block; }
 .section__head .arrow-link { align-self: center; }
 
 /* ---------- Жұмыс үлгілері ---------- */
-.projects { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 24px; }
+
+.project--link { display: block; }
+.project__open {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.project--link:hover .project__name { color: var(--accent); }
+.cover__shape.cover__shape--accent { background: linear-gradient(180deg, var(--accent), #7d3a22); }
+.cover__shape.cover__shape--light { background: linear-gradient(90deg, #e9e1d4, #fffdf9 55%, #d9cdbb); box-shadow: -44px 24px 0 -6px #cbbda9; }
 
 .project { cursor: default; }
 
@@ -647,45 +661,6 @@ svg { display: block; }
 .steps h3 { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 .steps p { font-size: 14px; color: var(--muted); }
 
-/* ---------- Пікірлер ---------- */
-.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-
-.review {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 28px;
-  padding: 28px 28px 24px 56px;
-  border: 1px solid var(--line);
-  position: relative;
-}
-.review::before {
-  content: "“";
-  position: absolute;
-  left: 22px;
-  top: 18px;
-  font-family: var(--font-serif);
-  font-size: 48px;
-  line-height: 1;
-  color: var(--accent);
-}
-.review blockquote { font-size: 14px; color: var(--muted); }
-.review figcaption { display: flex; align-items: center; gap: 12px; }
-.review strong { display: block; font-size: 13px; font-weight: 600; }
-.review small { font-size: 12px; color: var(--muted); }
-
-.avatar {
-  width: 40px;
-  height: 40px;
-  display: grid;
-  place-items: center;
-  font-family: var(--font-serif);
-  font-size: 20px;
-  color: var(--white);
-  background: var(--ink);
-  border-radius: 50%;
-}
-
 /* ---------- Байланыс ---------- */
 .contact__inner {
   display: grid;
@@ -808,7 +783,6 @@ svg { display: block; }
 
   .section__head { grid-template-columns: 1fr; gap: 16px; }
   .about { grid-template-columns: 1fr; gap: 48px; }
-  .reviews { grid-template-columns: 1fr; max-width: 560px; }
 }
 
 @media (max-width: 640px) {
@@ -830,8 +804,6 @@ svg { display: block; }
   .stats strong { font-size: 38px; }
   .pricing { grid-template-columns: 1fr; }
   .price { padding: 28px 22px; }
-  .review { padding: 24px 20px 20px 48px; }
-  .review::before { left: 16px; }
 
   .contact__inner { grid-template-columns: 1fr; gap: 28px; }
   .contact__cta { grid-column: auto; grid-row: auto; justify-self: stretch; }
